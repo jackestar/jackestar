@@ -77,14 +77,14 @@ $ arm-none-eabi-size jackestar/*
 <!--DMESG:START-->
 ```text
 $ dmesg | tail -n 8
-[     0.000000] commit  JS-Blog: fix: typo, and some clean up (63ef274)
-[  9198.000000] commit  JS-Blog: fix: lint and add event type (b82d6c8)
-[257259.000000] commit  JS-Blog: feat: Moved sections and added links to hero (be3b05b)
-[311537.000000] commit  ESP01S-Kitchen: More Robust wifi config (0dfac1e)
-[517282.000000] commit  TDA75610: update gitignore (76b8f69)
-[517859.000000] commit  ESP01S-Kitchen: Added Mount holes (PCB), Date (Schematic) (68f1b7c)
-[931398.000000] commit  kickstart.nvim: Base config (0255220)
-[934976.000000] commit  kickstart.nvim: Add packages requirements for arch, added ssh clipboard s... (4e7f444)
+[      0.000000] commit  JS-Blog: feat: Moved sections and added links to hero (be3b05b)
+[  54278.000000] commit  ESP01S-Kitchen: More Robust wifi config (0dfac1e)
+[ 260023.000000] commit  TDA75610: update gitignore (76b8f69)
+[ 260600.000000] commit  ESP01S-Kitchen: Added Mount holes (PCB), Date (Schematic) (68f1b7c)
+[ 674139.000000] commit  kickstart.nvim: Base config (0255220)
+[ 677717.000000] commit  kickstart.nvim: Add packages requirements for arch, added ssh clipboard s... (4e7f444)
+[1261786.000000] commit  JS-Blog: remove old version (212e9ff)
+[1261364.000000] commit  JS-Blog: fix: maybe the worst way to handle links by a parser on t... (0184ec3)
 ```
 <!--DMESG:END-->
 
