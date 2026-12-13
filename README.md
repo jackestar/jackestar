@@ -77,14 +77,14 @@ $ arm-none-eabi-size jackestar/*
 <!--DMESG:START-->
 ```text
 $ dmesg | tail -n 8
-[      0.000000] commit  TDA75610: update gitignore (76b8f69)
-[    577.000000] commit  ESP01S-Kitchen: Added Mount holes (PCB), Date (Schematic) (68f1b7c)
-[ 414116.000000] commit  kickstart.nvim: Base config (0255220)
-[ 417694.000000] commit  kickstart.nvim: Add packages requirements for arch, added ssh clipboard s... (4e7f444)
-[1001763.000000] commit  JS-Blog: remove old version (212e9ff)
-[1001341.000000] commit  JS-Blog: fix: maybe the worst way to handle links by a parser on t... (0184ec3)
-[1046764.000000] commit  JS-Blog: Responsive design stuff (954329b)
-[1134626.000000] commit  JS-Blog: Added showcase content (40cec44)
+[      0.000000] commit  kickstart.nvim: Base config (0255220)
+[   3578.000000] commit  kickstart.nvim: Add packages requirements for arch, added ssh clipboard s... (4e7f444)
+[ 587647.000000] commit  JS-Blog: remove old version (212e9ff)
+[ 587225.000000] commit  JS-Blog: fix: maybe the worst way to handle links by a parser on t... (0184ec3)
+[ 632648.000000] commit  JS-Blog: Responsive design stuff (954329b)
+[ 720510.000000] commit  JS-Blog: Added showcase content (40cec44)
+[1916833.000000] commit  esp32-thermocouple: Update Readme (935288c)
+[1917303.000000] commit  esp32-thermocouple: Update Icon (for light backgrounds) (0011e25)
 ```
 <!--DMESG:END-->
 
