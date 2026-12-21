@@ -77,13 +77,12 @@ $ arm-none-eabi-size jackestar/*
 <!--DMESG:START-->
 ```text
 $ dmesg | tail -n 8
-[      0.000000] commit  kickstart.nvim: Add packages requirements for arch, added ssh clipboard s... (4e7f444)
-[ 584069.000000] commit  JS-Blog: remove old version (212e9ff)
-[ 583647.000000] commit  JS-Blog: fix: maybe the worst way to handle links by a parser on t... (0184ec3)
-[ 629070.000000] commit  JS-Blog: Responsive design stuff (954329b)
-[ 716932.000000] commit  JS-Blog: Added showcase content (40cec44)
-[1913255.000000] commit  esp32-thermocouple: Update Readme (935288c)
-[1913725.000000] commit  esp32-thermocouple: Update Icon (for light backgrounds) (0011e25)
+[      0.000000] commit  JS-Blog: remove old version (212e9ff)
+[   -422.000000] commit  JS-Blog: fix: maybe the worst way to handle links by a parser on t... (0184ec3)
+[  45001.000000] commit  JS-Blog: Responsive design stuff (954329b)
+[ 132863.000000] commit  JS-Blog: Added showcase content (40cec44)
+[1329186.000000] commit  esp32-thermocouple: Update Readme (935288c)
+[1329656.000000] commit  esp32-thermocouple: Update Icon (for light backgrounds) (0011e25)
 ```
 <!--DMESG:END-->
 
