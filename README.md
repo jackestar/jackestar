@@ -77,14 +77,13 @@ $ arm-none-eabi-size jackestar/*
 <!--DMESG:START-->
 ```text
 $ dmesg | tail -n 8
-[      0.000000] commit  JS-Blog: Responsive design stuff (954329b)
-[  87862.000000] commit  JS-Blog: Added showcase content (40cec44)
-[1284185.000000] commit  esp32-thermocouple: Update Readme (935288c)
-[1284655.000000] commit  esp32-thermocouple: Update Icon (for light backgrounds) (0011e25)
-[2233677.000000] commit  JS-Blog: feat: blind test buckets (9ce2fe2)
-[2328644.000000] commit  JS-Blog: robots.txt and headers (4f0dfb8)
-[2579736.000000] commit  JS-Blog: Remove template links from skills (cafd4c3)
-[2577409.000000] commit  JS-Blog: i18n (portfolio, and blog details) (2083da5)
+[      0.000000] commit  JS-Blog: Added showcase content (40cec44)
+[1196323.000000] commit  esp32-thermocouple: Update Readme (935288c)
+[1196793.000000] commit  esp32-thermocouple: Update Icon (for light backgrounds) (0011e25)
+[2145815.000000] commit  JS-Blog: feat: blind test buckets (9ce2fe2)
+[2240782.000000] commit  JS-Blog: robots.txt and headers (4f0dfb8)
+[2491874.000000] commit  JS-Blog: Remove template links from skills (cafd4c3)
+[2489547.000000] commit  JS-Blog: i18n (portfolio, and blog details) (2083da5)
 ```
 <!--DMESG:END-->
 
