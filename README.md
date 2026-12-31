@@ -66,11 +66,11 @@ STM32: <kbd>G431</kbd>
 ```text
 $ arm-none-eabi-size jackestar/*
    text    data     bss     dec     hex filename
-2974736   35039       9 3009784  2decf8 JavaScript
+2974736   28543       9 3003288  2dd398 JavaScript
  120798    9632       5  130435   1fd83 C++
- 102671    1419       3  104093   1969d Shell
+ 102671    1016       2  103689   19509 Shell
   65843    9430       4   75277   1260d Python
-      0   62310       1   62311    f367 Astro
+  37302   23820      10   61132    eecc CSS
 ```
 <!--SIZE:END-->
 
